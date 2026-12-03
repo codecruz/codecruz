@@ -10,7 +10,7 @@
 </p>
 
 
-🛠️  Full-stack developer from southern Spain, happiest knee-deep in data. I specialize in APIs, ETL and data migration (PHP · Python · JavaScript), with a soft spot for large-scale processing, GIS and web scraping. After hours I build things I'd actually use: [**Kana~boo**](https://www.kana-boo.com/), [**Preparados72h**](https://prep72h.com/), [**spain-postal-codes**](https://codecruz.github.io/spain-postal-codes/), [**Currency Flow**](https://codecruz.github.io/currency-flow-api/), **Hefesto** and two plugins for Claude Code and Codex, [**langstats**](https://codecruz.github.io/langstats/) and [**annotate**](https://codecruz.github.io/annotate/), all below. Lately I spend a lot of time where backend meets LLMs: MCP servers, RAG and agents that know when to hand work to a local model.
+🛠️  Full-stack developer from southern Spain, happiest knee-deep in data. I specialize in APIs, ETL and data migration (PHP · Python · JavaScript), with a soft spot for large-scale processing, GIS and web scraping. After hours I build things I'd actually use: [**Kana~boo**](https://www.kana-boo.com/), [**Preparados72h**](https://prep72h.com/), [**spain-postal-codes**](https://codecruz.github.io/spain-postal-codes/), [**Currency Flow**](https://codecruz.github.io/currency-flow-api/), two plugins for Claude Code and Codex ([**langstats**](https://codecruz.github.io/langstats/) and [**annotate**](https://codecruz.github.io/annotate/)) and **Hefesto**, all below. Lately I spend a lot of time where backend meets LLMs: MCP servers, RAG and agents that know when to hand work to a local model.
   
 <div align="center">
 <a href='https://ko-fi.com/D4S522CGYR' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi6.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
@@ -162,56 +162,6 @@
       </p>
     </td>
   </tr>
-  <tr>
-    <td align="center" colspan="2" valign="top">
-      <h3>⚒️🤖 Hefesto</h3>
-      <img src="https://img.shields.io/badge/Status-🚧%20Active%20development-F0883E?style=flat-square">
-      <img src="https://img.shields.io/badge/Runs-on%20your%20machine-5A0FC8?style=flat-square">
-      <p>
-        <b>One control panel to rule them all: every AI tool on my machine, and the machine they run on.</b>
-        It reads the local records of <b>Claude Code, Codex CLI, Gemini CLI, OpenCode and Ollama</b> into
-        one ledger: tokens, estimated cost, sessions, models and projects, with subscription limits and
-        <b>budgets that span tools</b>. A projects view shows where everything I build with AI stands
-        (spend, git, pull requests and CI) and starts any project locally with one button, next to the
-        state of my services, containers, databases and local models.
-      </p>
-      <p>
-        It also <b>listens and acts</b>: an assistant you can talk to by text or voice (local Whisper in,
-        local Piper out, in Spanish or English) answers fixed commands instantly, hands everything else to
-        Claude Code and <b>searches what was said in past sessions</b>. When a project doesn't start,
-        <b>the AI engine you have installed fixes it</b> (Claude Code, Codex CLI, Gemini CLI or OpenCode),
-        and Hefesto restarts the project to check the fix instead of taking the engine's word. The interface
-        only promises what each engine guarantees: with Claude Code a fix can run <b>supervised</b>, asking
-        before each command and file change, and guardrails and your own rules, per command or per file, are
-        enforced by Hefesto on every action, with a box to test a rule before trusting it.
-      </p>
-      <p>
-        The same numbers reach a <b>React dashboard</b>, a <b>terminal UI</b>, a <b>CLI</b>, a CSV/JSON export
-        and an <b>MCP server</b> any agent can query to see what it, and every other tool, has spent.
-        Everything is configured from one file, with modules you switch on (subscription limits, AI news,
-        GitHub, or a script of your own). It runs as an always-on desktop app on Linux and in the
-        browser on Windows, tested in CI on both.
-      </p>
-      <p>
-        <img src="assets/hefesto-home.png" width="49%" alt="Hefesto home: today's figures, subscription limits and budgets, and the AI tools and models found on the machine">
-        <img src="assets/hefesto-ai-usage.png" width="49%" alt="AI usage: daily tokens by tool, estimated cost, sessions and budgets across Claude Code and Codex CLI">
-        <img src="assets/hefesto-projects.png" width="49%" alt="Projects: spend per tool, git branch, last commit and a Start button for every folder worked on with AI">
-        <img src="assets/hefesto-settings.png" width="49%" alt="Guardrails: which critical actions ask a person first, are never allowed or stop being critical">
-        <br/>
-        <sub>Home · AI usage · Projects · Guardrails. Screenshots use demo data.</sub>
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white">
-        <img src="https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white">
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black">
-        <img src="https://img.shields.io/badge/Ink-000000?style=flat">
-        <img src="https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white">
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
-        <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white">
-      </p>
-    </td>
-  </tr>
 </table>
 
 ## 🧩 Claude Code and Codex Plugins
@@ -293,6 +243,59 @@
         <code>codex plugin marketplace add codecruz/plugins</code><br>
         <code>codex plugin add langstats@codecruz</code><br>
         <code>codex plugin add annotate@codecruz</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <h3>⚒️🤖 Hefesto</h3>
+      <img src="https://img.shields.io/badge/Status-🚧%20Active%20development-F0883E?style=flat-square">
+      <img src="https://img.shields.io/badge/Runs-on%20your%20machine-5A0FC8?style=flat-square">
+      <p>
+        <b>One control panel to rule them all: every AI tool on my machine, and the machine they run on.</b>
+        It reads the local records of <b>Claude Code, Codex CLI, Gemini CLI, OpenCode and Ollama</b> into
+        one ledger: tokens, estimated cost, sessions, models and projects, with subscription limits and
+        <b>budgets that span tools</b>. A projects view shows where everything I build with AI stands
+        (spend, git, pull requests and CI) and starts any project locally with one button, next to the
+        state of my services, containers, databases and local models.
+      </p>
+      <p>
+        It also <b>listens and acts</b>: an assistant you can talk to by text or voice (local Whisper in,
+        local Piper out, in Spanish or English) answers fixed commands instantly, hands everything else to
+        Claude Code and <b>searches what was said in past sessions</b>. When a project doesn't start,
+        <b>the AI engine you have installed fixes it</b> (Claude Code, Codex CLI, Gemini CLI or OpenCode),
+        and Hefesto restarts the project to check the fix instead of taking the engine's word. The interface
+        only promises what each engine guarantees: with Claude Code a fix can run <b>supervised</b>, asking
+        before each command and file change, and guardrails and your own rules, per command or per file, are
+        enforced by Hefesto on every action, with a box to test a rule before trusting it.
+      </p>
+      <p>
+        The same numbers reach a <b>React dashboard</b>, a <b>terminal UI</b>, a <b>CLI</b>, a CSV/JSON export
+        and an <b>MCP server</b> any agent can query to see what it, and every other tool, has spent.
+        Everything is configured from one file, with modules you switch on (subscription limits, AI news,
+        GitHub, or a script of your own). It runs as an always-on desktop app on Linux and in the
+        browser on Windows, tested in CI on both.
+      </p>
+      <p>
+        <img src="assets/hefesto-home.png" width="49%" alt="Hefesto home: today's figures, subscription limits and budgets, and the AI tools and models found on the machine">
+        <img src="assets/hefesto-ai-usage.png" width="49%" alt="AI usage: daily tokens by tool, estimated cost, sessions and budgets across Claude Code and Codex CLI">
+        <img src="assets/hefesto-projects.png" width="49%" alt="Projects: spend per tool, git branch, last commit and a Start button for every folder worked on with AI">
+        <img src="assets/hefesto-settings.png" width="49%" alt="Guardrails: which critical actions ask a person first, are never allowed or stop being critical">
+        <br/>
+        <sub>Home · AI usage · Projects · Guardrails. Screenshots use demo data.</sub>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white">
+        <img src="https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white">
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black">
+        <img src="https://img.shields.io/badge/Ink-000000?style=flat">
+        <img src="https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white">
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white">
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">
+        <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white">
       </p>
     </td>
   </tr>
