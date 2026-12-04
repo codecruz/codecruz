@@ -449,7 +449,8 @@ A fitness diary with anime gamification: log steps, calories, protein, water, we
 <!--START_SECTION:langstats-->
 
 ```txt
-JavaScript                      🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸   100.00 %
+Astro                           🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸··········   60.87 %
+JavaScript                      🌸🌸🌸🌸🌸🌸🌸🌸🌸🌸···············   39.13 %
 ```
 
 <!--END_SECTION:langstats-->
